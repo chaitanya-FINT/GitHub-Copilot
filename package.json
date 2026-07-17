@@ -1,0 +1,27 @@
+{
+  "name": "github-copilot-learn",
+  "version": "1.0.0",
+  "description": "This Microsoft reference application is now being maintained by [NimblePros](https://nimblepros.com/).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chaitanya-FINT/GitHub-Copilot-Learn.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/chaitanya-FINT/GitHub-Copilot-Learn/issues"
+  },
+  "homepage": "https://github.com/chaitanya-FINT/GitHub-Copilot-Learn#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1"
+  }
+}
